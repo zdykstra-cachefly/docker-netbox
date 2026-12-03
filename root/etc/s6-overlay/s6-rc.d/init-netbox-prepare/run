@@ -25,7 +25,7 @@ fi
 if [[ ! -e "/app/netbox/netbox/project-static/docs/index.html" ]]; then
     cd /app/netbox || exit 1
     echo "Building local documentation"
-    mkdocs build -q
+    zensical build
     cd /app/netbox/netbox || exit 1
 fi
 
